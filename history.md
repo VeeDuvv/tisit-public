@@ -9489,3 +9489,20 @@ This file automatically records snapshot entries each time the private repo publ
 
 ---
 
+## Mon Nov 30 13:03:30 UTC 2026
+
+**Recent Commits:**
+- ee57e8f Fix: show daily sweep runs on watch-topics page (#336) (10 seconds ago)
+- 03d965f Fix NoneType in _match_source_to_topics string join (#336) (9 minutes ago)
+- bb15467 Merge pull request #337 from VeeDuvv/issue-336-radar-hn-rss (14 minutes ago)
+- bbccaa2 Radar: HN connector + RSS-enabled trusted sources (#336) (14 minutes ago)
+- 274fbcf CLI: related terms as bullets with library status indicators (#334) (2 days ago)
+**Commit Count (30 days):**
+- Total commits: 65
+
+**Lines Added/Deleted (30 days):**
+- Lines added: 3500
+- Lines deleted: 16711
+
+---
+
