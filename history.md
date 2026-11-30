@@ -9472,3 +9472,20 @@ This file automatically records snapshot entries each time the private repo publ
 
 ---
 
+## Mon Nov 30 12:55:07 UTC 2026
+
+**Recent Commits:**
+- 03d965f Fix NoneType in _match_source_to_topics string join (#336) (11 seconds ago)
+- bb15467 Merge pull request #337 from VeeDuvv/issue-336-radar-hn-rss (6 minutes ago)
+- bbccaa2 Radar: HN connector + RSS-enabled trusted sources (#336) (6 minutes ago)
+- 274fbcf CLI: related terms as bullets with library status indicators (#334) (2 days ago)
+- 8c1ed6d CLI: redesign note view with colors, spacing, structured sections (#334) (2 days ago)
+**Commit Count (30 days):**
+- Total commits: 64
+
+**Lines Added/Deleted (30 days):**
+- Lines added: 3494
+- Lines deleted: 16708
+
+---
+
