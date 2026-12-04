@@ -9557,3 +9557,20 @@ This file automatically records snapshot entries each time the private repo publ
 
 ---
 
+## Fri Dec  4 01:39:04 UTC 2026
+
+**Recent Commits:**
+- 6efd33e Merge pull request #342 from VeeDuvv/issue-341-unified-connectors (3 days ago)
+- cd1f35b Unified source fetching: all sweep paths use fetch_all_sources() (#341) (3 days ago)
+- ee57e8f Fix: show daily sweep runs on watch-topics page (#336) (4 days ago)
+- 03d965f Fix NoneType in _match_source_to_topics string join (#336) (4 days ago)
+- bb15467 Merge pull request #337 from VeeDuvv/issue-336-radar-hn-rss (4 days ago)
+**Commit Count (30 days):**
+- Total commits: 67
+
+**Lines Added/Deleted (30 days):**
+- Lines added: 3578
+- Lines deleted: 16781
+
+---
+
