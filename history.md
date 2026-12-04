@@ -9574,3 +9574,20 @@ This file automatically records snapshot entries each time the private repo publ
 
 ---
 
+## Fri Dec  4 16:49:25 UTC 2026
+
+**Recent Commits:**
+- a5b0adb Add static landing page for GitHub Pages (#348) (10 seconds ago)
+- 6efd33e Merge pull request #342 from VeeDuvv/issue-341-unified-connectors (4 days ago)
+- cd1f35b Unified source fetching: all sweep paths use fetch_all_sources() (#341) (4 days ago)
+- ee57e8f Fix: show daily sweep runs on watch-topics page (#336) (4 days ago)
+- 03d965f Fix NoneType in _match_source_to_topics string join (#336) (4 days ago)
+**Commit Count (30 days):**
+- Total commits: 68
+
+**Lines Added/Deleted (30 days):**
+- Lines added: 3665
+- Lines deleted: 16781
+
+---
+
