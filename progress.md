@@ -1,18 +1,18 @@
 # TISIT Development Progress
 
-Last Updated: Sun Dec  6 08:27:22 UTC 2026
+Last Updated: Mon Dec  7 09:18:48 UTC 2026
 
 ## Recent Commits
-- a5b0adb Add static landing page for GitHub Pages (#348) (2 days ago)
-- 6efd33e Merge pull request #342 from VeeDuvv/issue-341-unified-connectors (6 days ago)
-- cd1f35b Unified source fetching: all sweep paths use fetch_all_sources() (#341) (6 days ago)
-- ee57e8f Fix: show daily sweep runs on watch-topics page (#336) (6 days ago)
-- 03d965f Fix NoneType in _match_source_to_topics string join (#336) (6 days ago)
-- bb15467 Merge pull request #337 from VeeDuvv/issue-336-radar-hn-rss (6 days ago)
-- bbccaa2 Radar: HN connector + RSS-enabled trusted sources (#336) (6 days ago)
-- 274fbcf CLI: related terms as bullets with library status indicators (#334) (8 days ago)
-- 8c1ed6d CLI: redesign note view with colors, spacing, structured sections (#334) (8 days ago)
-- 3067d22 Merge pull request #335 from VeeDuvv/issue-334-cli-note-order (8 days ago)
+- a5b0adb Add static landing page for GitHub Pages (#348) (3 days ago)
+- 6efd33e Merge pull request #342 from VeeDuvv/issue-341-unified-connectors (7 days ago)
+- cd1f35b Unified source fetching: all sweep paths use fetch_all_sources() (#341) (7 days ago)
+- ee57e8f Fix: show daily sweep runs on watch-topics page (#336) (7 days ago)
+- 03d965f Fix NoneType in _match_source_to_topics string join (#336) (7 days ago)
+- bb15467 Merge pull request #337 from VeeDuvv/issue-336-radar-hn-rss (7 days ago)
+- bbccaa2 Radar: HN connector + RSS-enabled trusted sources (#336) (7 days ago)
+- 274fbcf CLI: related terms as bullets with library status indicators (#334) (9 days ago)
+- 8c1ed6d CLI: redesign note view with colors, spacing, structured sections (#334) (9 days ago)
+- 3067d22 Merge pull request #335 from VeeDuvv/issue-334-cli-note-order (9 days ago)
 ## Commit Activity (Last 30 Days)
 - Total commits: 68
 
