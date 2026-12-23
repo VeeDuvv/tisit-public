@@ -1,6 +1,6 @@
 # TISIT Development Progress
 
-Last Updated: Tue Dec 22 07:14:11 UTC 2026
+Last Updated: Wed Dec 23 06:48:52 UTC 2026
 
 ## Recent Commits
 - a5b0adb Add static landing page for GitHub Pages (#348) (3 weeks ago)
@@ -10,9 +10,9 @@ Last Updated: Tue Dec 22 07:14:11 UTC 2026
 - 03d965f Fix NoneType in _match_source_to_topics string join (#336) (3 weeks ago)
 - bb15467 Merge pull request #337 from VeeDuvv/issue-336-radar-hn-rss (3 weeks ago)
 - bbccaa2 Radar: HN connector + RSS-enabled trusted sources (#336) (3 weeks ago)
-- 274fbcf CLI: related terms as bullets with library status indicators (#334) (3 weeks ago)
-- 8c1ed6d CLI: redesign note view with colors, spacing, structured sections (#334) (3 weeks ago)
-- 3067d22 Merge pull request #335 from VeeDuvv/issue-334-cli-note-order (3 weeks ago)
+- 274fbcf CLI: related terms as bullets with library status indicators (#334) (4 weeks ago)
+- 8c1ed6d CLI: redesign note view with colors, spacing, structured sections (#334) (4 weeks ago)
+- 3067d22 Merge pull request #335 from VeeDuvv/issue-334-cli-note-order (4 weeks ago)
 ## Commit Activity (Last 30 Days)
 - Total commits: 68
 
